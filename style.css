@@ -1,0 +1,149 @@
+* {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            width: 100%;
+            background: #EEAECA;
+            background: linear-gradient(322deg, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 16px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(7.9px);
+            -webkit-backdrop-filter: blur(7.9px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            width: 300px;
+            height: 400px;
+            border: none;
+            perspective: 1000px;
+        }
+        .card {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.8s;
+            transform-style: preserve-3d;
+        }
+
+        .container:hover .card {
+            transform: rotateX(180deg);
+        }
+
+        .card-front,
+        .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            /* Safari */
+            backface-visibility: hidden;
+            border-radius: 16px;
+        }
+
+        .card-front {
+            background-color: #bbb;
+            background: url(profile-image.jpg) center center / cover no-repeat;
+            color: #bbb;
+
+        }
+        .title{
+            position: absolute;
+            top: 60px;
+            right: 55px;
+            font-size: 20px;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+        .sub-title{
+            position: absolute;
+            top: 83px;
+            right: 30px;
+            font-size: 15px;
+            font-weight: 500;
+        }
+        .card-front button{
+            height: auto;
+            border-radius: 15px;
+            background: yellow;
+            color: black;
+            border: none;
+            padding: 10px 20px;
+            font-size: 15px;
+            font-weight: 500;
+            position: absolute;
+            bottom: 15px;
+            right: 15px;
+            cursor: pointer;
+        }
+        .card-back {
+            background-color: dodgerblue;
+            background: url(profile-image.jpg) center center / cover no-repeat;
+            color: white;
+            transform: rotateX(180deg);
+        }
+        .back-info{
+            position: absolute;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.4);
+            height: 50%;
+            width: 100%;
+            border-radius: 16px;
+        }
+        .titlee{
+            text-align: center;
+            font-size: 25px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-top: 50px;
+            color: black;
+        }
+        .sub-ttl{
+            font-size: 15px;
+            font-weight: 500;
+            text-align: center;
+            color: #ffffffcb;
+            letter-spacing: 1px;
+        }
+        .progress{
+            bottom: 15px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 10px;
+            position: absolute;
+            width: 90%;
+        }
+        .number{
+            font-size: 20px;
+            font-weight: 800;
+            color: black;
+        }
+        .n-title{
+            font-weight: 600;
+            font-size: 15px;
+            color: #ffffffcb;
+        }
+        .plus{
+            height: auto;
+            border-radius: 15px;
+            background: yellow;
+            color: gray;
+            border: none;
+            padding: 10px 15px;
+            font-size: 20px;
+            font-weight: 500;
+            position: absolute;
+            top: -17px;
+            right: 15px;
+            cursor: pointer;
+        }
